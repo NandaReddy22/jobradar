@@ -99,11 +99,11 @@ function render(){
   if(j.stale)tags.append(node('span','Source failed — reverify','tag review'));
   a.append(top,node('h3',j.title,'job-title'),tags);
  const dates=node('div',null,'job-dates');
- dates.append(node('span',discoveryLabel(j,at)));a.append(dates);
+ dates.append(node('span',discoveryLabel(j,at)));
   if(j.evidence?.length){let d=node('details',null,'evidence');d.append(node('summary','Experience evidence'));let ul=node('ul');for(let t of j.evidence)ul.append(node('li',t));d.append(ul);a.append(d);}
   let actions=node('div',null,'actions');
   if(validLink(j.url)){let link=node('a','View & apply','button');link.href=j.url;link.target='_blank';link.rel='noopener noreferrer';actions.append(link);}
-  a.append(actions);$('jobs').append(a);
+  const footer=node('div',null,'job-footer');footer.append(dates,actions);a.append(footer);$('jobs').append(a);
  }
  $('sources').replaceChildren(...feed.sources.map(s=>{let x=node('div',null,'source');x.append(node('strong',s.name+' · '+s.status),node('span',s.status==='ok'?s.scanned+' scanned · '+s.roles+' relevant · '+s.match+' match · '+s.stretch+' stretch · '+s.review+' review':s.error||'Error'));return x;}));
 }

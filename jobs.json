@@ -1,6 +1,95 @@
 {
-  "last_run": "2026-12-31T16:31:58+00:00",
+  "last_run": "2026-12-31T17:32:31+00:00",
   "jobs": [
+    {
+      "id": "verified:search:fe9103ab9801d133dc59f8c0",
+      "company": "NTT DATA Services",
+      "title": "Senior Salesforce Developer",
+      "location": "Delhi, India",
+      "url": "https://careers-inc.nttdata.com/job/Delhi-Salesforce-Sr_-Dev-DL/1416472400",
+      "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud",
+        "Service Cloud"
+      ],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": "2026-12-29",
+      "first_seen": "2026-12-31T17:32:31+00:00",
+      "last_seen": "2026-12-31T17:32:31+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:9e082e002c4f4e457d9e8669",
+      "company": "NTT DATA Services",
+      "title": "Salesforce Agentforce Developer",
+      "location": "Bengaluru, India",
+      "url": "https://careers-inc.nttdata.com/job/Bangalore-Salesforce-Agent-force-Developer-KA/1442162400",
+      "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud",
+        "Service Cloud"
+      ],
+      "fit": "match",
+      "experience": "Includes 2.5 years",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-31T17:32:22+00:00",
+      "last_seen": "2026-12-31T17:32:31+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:f37677f9eb27e4796ab57c6e",
+      "company": "NTT DATA Services",
+      "title": "Agentforce Developer (Salesforce)",
+      "location": "Pune, India",
+      "url": "https://careers-inc.nttdata.com/job/Pune-Agentforce-Developer-MH/1400645800",
+      "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud",
+        "Service Cloud"
+      ],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-31T17:32:22+00:00",
+      "last_seen": "2026-12-31T17:32:31+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:21b755e58b3da67c23ed0e8e",
+      "company": "Wipro",
+      "title": "Boomi Developer",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://careers.wipro.com/job/Pune-Boomi-Developer-IND-411005/220523-en_US",
+      "category": "Boomi",
+      "clouds": [],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": "2026-11-23",
+      "first_seen": "2026-12-31T17:32:22+00:00",
+      "last_seen": "2026-12-31T17:32:31+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:08c9ed65c676c5e7374eae77",
+      "company": "Accenture",
+      "title": "I&P GN-I&E- Life Science CRM Analyst (Veeva CRM / Vault CRM)",
+      "location": "Bengaluru, India",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=R00374907_en",
+      "category": "Veeva CRM",
+      "clouds": [],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": null,
+      "first_seen": "2026-12-31T17:32:22+00:00",
+      "last_seen": "2026-12-31T17:32:31+00:00",
+      "stale": false,
+      "evidence": []
+    },
     {
       "id": "verified:search:c3c5d855408744fdf632ac21",
       "company": "Verint",
@@ -402,7 +491,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -418,7 +507,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -434,7 +523,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -450,7 +539,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -466,7 +555,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -482,7 +571,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -498,7 +587,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -580,7 +669,7 @@
       "experience": "Preferred experience includes 2.5 years; minimum unconfirmed",
       "posted": "2026-10-22T08:01:05-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -596,7 +685,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-06-15T13:15:33-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -612,7 +701,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-11-30T02:40:43-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -630,7 +719,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-17T11:32:19-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -648,7 +737,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-17T11:36:18-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -667,7 +756,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-10-06T15:27:13-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -685,7 +774,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-08-24T10:09:34-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -704,7 +793,7 @@
       "experience": "Minimum 3 years",
       "posted": "2026-12-10T13:25:40-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -720,7 +809,7 @@
       "experience": "Experience not stated",
       "posted": "2026-12-22T06:48:57-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -736,7 +825,7 @@
       "experience": "Experience not stated",
       "posted": "2026-12-22T06:49:02-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -752,7 +841,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-09T09:34:15-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -770,7 +859,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -788,7 +877,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -806,7 +895,7 @@
       "experience": "Minimum 3 years",
       "posted": "2026-12-29T12:07:31-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -822,7 +911,7 @@
       "experience": "Minimum 3 years",
       "posted": "2026-12-29T03:07:29-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -838,7 +927,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-04-25T13:14:06-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -854,7 +943,7 @@
       "experience": "Includes 2.5 years",
       "posted": "2026-12-18T06:19:50-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     },
@@ -870,7 +959,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-11T09:44:06-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T16:30:37+00:00",
+      "last_seen": "2026-12-31T17:31:11+00:00",
       "stale": false,
       "evidence": []
     }
@@ -879,7 +968,7 @@
     {
       "name": "AHEAD",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 107,
       "roles": 2,
       "match": 0,
@@ -890,7 +979,7 @@
     {
       "name": "Boomi",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 43,
       "roles": 1,
       "match": 0,
@@ -901,7 +990,7 @@
     {
       "name": "Chainguard",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 87,
       "roles": 1,
       "match": 0,
@@ -912,7 +1001,7 @@
     {
       "name": "Dataiku",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 32,
       "roles": 0,
       "match": 0,
@@ -923,7 +1012,7 @@
     {
       "name": "Ethos",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 76,
       "roles": 1,
       "match": 0,
@@ -934,7 +1023,7 @@
     {
       "name": "Everpure",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 451,
       "roles": 1,
       "match": 0,
@@ -945,7 +1034,7 @@
     {
       "name": "Fictiv",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 106,
       "roles": 2,
       "match": 0,
@@ -956,7 +1045,7 @@
     {
       "name": "Inizio",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 13,
       "roles": 2,
       "match": 0,
@@ -967,7 +1056,7 @@
     {
       "name": "Litmos",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 14,
       "roles": 1,
       "match": 0,
@@ -978,7 +1067,7 @@
     {
       "name": "NICE",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 149,
       "roles": 2,
       "match": 1,
@@ -989,7 +1078,7 @@
     {
       "name": "NeuraFlash",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 67,
       "roles": 4,
       "match": 0,
@@ -1000,18 +1089,18 @@
     {
       "name": "Official web discovery",
       "status": "ok",
-      "checked": "2026-12-31T16:31:58+00:00",
-      "scanned": 1,
-      "roles": 1,
+      "checked": "2026-12-31T17:32:31+00:00",
+      "scanned": 5,
+      "roles": 5,
       "match": 1,
-      "stretch": 0,
+      "stretch": 4,
       "review": 0,
       "outside": 0
     },
     {
       "name": "Omni Design",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 56,
       "roles": 0,
       "match": 0,
@@ -1022,7 +1111,7 @@
     {
       "name": "Smartsheet",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 78,
       "roles": 1,
       "match": 0,
@@ -1033,7 +1122,7 @@
     {
       "name": "Veeva Systems",
       "status": "ok",
-      "checked": "2026-12-31T16:30:37+00:00",
+      "checked": "2026-12-31T17:31:11+00:00",
       "scanned": 869,
       "roles": 7,
       "match": 0,

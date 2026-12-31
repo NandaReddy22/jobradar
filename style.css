@@ -78,3 +78,62 @@ body{background:var(--bg)}
 .hero-icon svg{display:block;width:78%;height:78%}
 @media(max-width:1000px){.brand-art{width:200px;height:200px;right:3%}}
 @media(max-width:680px){.brand img{width:37px;height:37px;border-radius:10px}.brand-art{width:145px;height:145px;right:-30px;top:14px;opacity:.26}.welcome-copy{max-width:94%}}
+
+/* A quieter, nature-inspired palette: chalk, sage, and soft charcoal. */
+:root {
+ --bg:#f7f8f4;--panel:#fffefa;--panel-subtle:#f4f6f0;
+ --text:#26352b;--muted:#546556;--line:#dce4d7;
+ --blue:#37634b;--blue-soft:#e7eee4;--green:#2d6349;--green-soft:#e0eee2;
+ --amber:#795e32;--amber-soft:#f4ecdc;--violet:#5d6449;--violet-soft:#edf0e3;
+ --shadow:0 4px 16px rgba(40,57,43,.035);
+ --nav:#fffefa;--nav-text:#26352b;--nav-muted:#546556;--nav-border:#dce4d7;
+ --action:#38664d;--action-hover:#2a503c;--focus:#38664d;--hero:#eaf0e4;
+ --hero-border:#d6e2cf;--hero-text:#26352b;--hero-muted:#4e6350;
+ --hero-orbit:#b7cab0;--hero-icon:#dce9d7;--hero-art:#39624a;
+}
+:root[data-theme=dark] {
+ --bg:#131b16;--panel:#1f2922;--panel-subtle:#26332a;
+ --text:#e7eee4;--muted:#b0c0ae;--line:#394c3e;
+ --blue:#b6d3b3;--blue-soft:#314939;--green:#b8dfbd;--green-soft:#294634;
+ --amber:#e9d2a6;--amber-soft:#483e2b;--violet:#d8ddaf;--violet-soft:#394431;
+ --shadow:0 4px 16px rgba(0,0,0,.08);
+ --nav:#1a241d;--nav-text:#e7eee4;--nav-muted:#b0c0ae;--nav-border:#394c3e;
+ --action:#427453;--action-hover:#355d42;--focus:#c8e5c5;--hero:#233a2b;
+ --hero-border:#3c5944;--hero-text:#f0f5eb;--hero-muted:#c0d4bd;
+ --hero-orbit:#567d5e;--hero-icon:#36533d;--hero-art:#b6d3b3;
+}
+body{background:var(--bg)}
+.topbar{background:var(--nav);border-color:var(--nav-border)}
+.brand-dot{color:var(--blue)}.brand-kicker{letter-spacing:.10em}
+.theme-button{color:var(--text);background:var(--panel);border-color:var(--line)}
+.theme-button:hover{background:var(--panel-subtle)}
+.refresh-button{color:white;background:var(--action);border-color:var(--action);box-shadow:none}
+.refresh-button:hover{background:var(--action-hover)}
+.welcome{background:var(--hero);color:var(--hero-text);border:1px solid var(--hero-border);box-shadow:none;border-radius:23px;min-height:250px}
+.welcome::before{display:none}
+.welcome h1{color:var(--hero-text);font-weight:700;letter-spacing:-.045em}
+.welcome-copy{color:var(--hero-muted);max-width:585px}
+.eyebrow{color:var(--hero-muted);letter-spacing:.075em}
+.signal-dot{background:var(--hero-art);box-shadow:none}
+.divider{background:var(--hero-orbit)}
+.feed-health{background:var(--panel);border:1px solid var(--hero-border);color:var(--hero-muted)}
+.orbit,.orbit-inner{border-color:var(--hero-orbit);opacity:.7}
+.hero-icon{background:var(--hero-icon);border:1px solid var(--hero-orbit);box-shadow:none}
+.hero-icon svg{color:var(--hero-art)}
+.stat-tile{border:1px solid var(--line);box-shadow:none}
+.stat-tile strong{color:var(--text);font-weight:720}
+.stat-indicator{background:var(--blue)}
+.stat-match .stat-indicator{background:var(--green)}
+.stat-stretch .stat-indicator{background:var(--violet)}
+.stat-review .stat-indicator{background:var(--amber)}
+.stat-top,.stat-tile small{color:var(--muted)}
+.filters,.job-card,.source-panel{box-shadow:none}
+.filters label{font-weight:650}
+.input,select,input{background:var(--panel-subtle)}
+.job-card:hover{border-color:var(--blue);box-shadow:0 5px 18px rgba(40,57,43,.06)}
+.company-logo{color:var(--blue);background:var(--blue-soft)}
+.tag{border-radius:7px}
+.actions .button{background:var(--action);border-color:var(--action);font-weight:650}
+.actions .button:hover{background:var(--action-hover)}
+.section-kicker{letter-spacing:.12em}
+@media(max-width:680px){.welcome{min-height:235px}.brand-art{opacity:.25}.welcome-copy{max-width:94%}}

@@ -1,6 +1,105 @@
 {
-  "last_run": "2026-12-31T18:32:55+00:00",
+  "last_run": "2026-12-31T19:32:46+00:00",
   "jobs": [
+    {
+      "id": "verified:search:1bdec3bcce6f68fb45abb16b",
+      "company": "Deloitte",
+      "title": "Analyst - Salesforce Einstein Analytics",
+      "location": "Gurugram / Faridabad, India (Delhi CEC)",
+      "url": "https://southasiacareers.deloitte.com/job/Delhi-CEC-T%26amp%3BT-Customer-S%26amp%3BS-Analyst-SFDC-Einstein-Analytics-Delhi/62314244",
+      "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [
+        "Sales Cloud",
+        "Service Cloud"
+      ],
+      "fit": "match",
+      "experience": "Includes 2.5 years",
+      "posted": null,
+      "first_seen": "2026-12-31T19:32:46+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:bf0ed072439d6698d5082142",
+      "company": "Accenture",
+      "title": "Application Support Engineer (Veeva CRM)",
+      "location": "Hyderabad, India",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5937878-S2078365_en",
+      "category": "Veeva CRM",
+      "clouds": [],
+      "fit": "match",
+      "experience": "Includes 2.5 years",
+      "posted": null,
+      "first_seen": "2026-12-31T19:32:46+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:0d679c98b4822b9e2f70d5a7",
+      "company": "Accenture",
+      "title": "Application Support Engineer (Veeva CRM Senior Analyst)",
+      "location": "Hyderabad, India",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5939269-S2078372_en",
+      "category": "Veeva CRM",
+      "clouds": [],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": null,
+      "first_seen": "2026-12-31T19:32:46+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:7c7329a8c0e811de00983597",
+      "company": "Accenture",
+      "title": "Application Support Engineer (Veeva CRM Senior Analyst)",
+      "location": "Hyderabad, India",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5939270-S2078371_en",
+      "category": "Veeva CRM",
+      "clouds": [],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": null,
+      "first_seen": "2026-12-31T19:32:46+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:2c80852efc4833f787abdecf",
+      "company": "Accenture",
+      "title": "Packaged/SaaS Application Engineer (Veeva Vault CRM)",
+      "location": "Bengaluru, India",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5937845-S2078366_en",
+      "category": "Veeva CRM",
+      "clouds": [],
+      "fit": "match",
+      "experience": "Includes 2.5 years",
+      "posted": null,
+      "first_seen": "2026-12-31T19:32:46+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
+      "stale": false,
+      "evidence": []
+    },
+    {
+      "id": "verified:search:683fc1ab631d9fbc07e61e9d",
+      "company": "Accenture",
+      "title": "Packaged/SaaS Application Engineer (Veeva Vault CRM)",
+      "location": "Gurugram, India",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5937840-S2077617_en",
+      "category": "Veeva CRM",
+      "clouds": [],
+      "fit": "stretch",
+      "experience": "Minimum 3 years",
+      "posted": null,
+      "first_seen": "2026-12-31T19:32:46+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
+      "stale": false,
+      "evidence": []
+    },
     {
       "id": "verified:search:a14fdb52a8dd0536fe5d6cb9",
       "company": "Avathon",
@@ -461,7 +560,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T08:31:57+00:00",
-      "last_seen": "2026-12-31T08:31:57+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
       "stale": false,
       "evidence": []
     },
@@ -560,7 +659,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -576,7 +675,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -592,7 +691,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -608,7 +707,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -624,7 +723,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -640,7 +739,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -656,7 +755,7 @@
       "posted": null,
       "first_seen": "2026-12-31T07:29:44+00:00",
       "last_seen": "2026-12-31T18:31:06+00:00",
-      "stale": false,
+      "stale": true,
       "evidence": []
     },
     {
@@ -671,7 +770,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T06:31:34+00:00",
-      "last_seen": "2026-12-31T06:31:34+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
       "stale": false,
       "evidence": []
     },
@@ -689,7 +788,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T06:31:34+00:00",
-      "last_seen": "2026-12-31T06:31:34+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
       "stale": false,
       "evidence": []
     },
@@ -705,7 +804,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:57:55+00:00",
-      "last_seen": "2026-12-31T05:57:55+00:00",
+      "last_seen": "2026-12-31T19:32:46+00:00",
       "stale": false,
       "evidence": []
     },
@@ -721,7 +820,7 @@
       "experience": "Preferred experience includes 2.5 years; minimum unconfirmed",
       "posted": "2026-10-22T08:01:05-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -737,7 +836,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-06-15T13:15:33-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -753,7 +852,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-11-30T02:40:43-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -771,7 +870,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-17T11:32:19-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -789,7 +888,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-17T11:36:18-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -808,7 +907,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-10-06T15:27:13-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -826,7 +925,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-08-24T10:09:34-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -845,7 +944,7 @@
       "experience": "Minimum 3 years",
       "posted": "2026-12-10T13:25:40-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -861,7 +960,7 @@
       "experience": "Experience not stated",
       "posted": "2026-12-22T06:48:57-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -877,7 +976,7 @@
       "experience": "Experience not stated",
       "posted": "2026-12-22T06:49:02-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -893,7 +992,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-09T09:34:15-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -911,7 +1010,7 @@
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -929,7 +1028,7 @@
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -947,7 +1046,7 @@
       "experience": "Minimum 3 years",
       "posted": "2026-12-29T12:07:31-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -963,7 +1062,7 @@
       "experience": "Minimum 3 years",
       "posted": "2026-12-29T03:07:29-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -979,7 +1078,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-04-25T13:14:06-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -995,7 +1094,7 @@
       "experience": "Includes 2.5 years",
       "posted": "2026-12-18T06:19:50-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     },
@@ -1011,7 +1110,7 @@
       "experience": "Minimum above 3 years",
       "posted": "2026-12-11T09:44:06-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T18:31:06+00:00",
+      "last_seen": "2026-12-31T19:31:04+00:00",
       "stale": false,
       "evidence": []
     }
@@ -1020,7 +1119,7 @@
     {
       "name": "AHEAD",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 107,
       "roles": 2,
       "match": 0,
@@ -1031,7 +1130,7 @@
     {
       "name": "Boomi",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 43,
       "roles": 1,
       "match": 0,
@@ -1042,7 +1141,7 @@
     {
       "name": "Chainguard",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 87,
       "roles": 1,
       "match": 0,
@@ -1053,7 +1152,7 @@
     {
       "name": "Dataiku",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 32,
       "roles": 0,
       "match": 0,
@@ -1064,7 +1163,7 @@
     {
       "name": "Ethos",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 76,
       "roles": 1,
       "match": 0,
@@ -1075,7 +1174,7 @@
     {
       "name": "Everpure",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 451,
       "roles": 1,
       "match": 0,
@@ -1086,7 +1185,7 @@
     {
       "name": "Fictiv",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 106,
       "roles": 2,
       "match": 0,
@@ -1097,7 +1196,7 @@
     {
       "name": "Inizio",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 13,
       "roles": 2,
       "match": 0,
@@ -1108,7 +1207,7 @@
     {
       "name": "Litmos",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 14,
       "roles": 1,
       "match": 0,
@@ -1119,7 +1218,7 @@
     {
       "name": "NICE",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 149,
       "roles": 2,
       "match": 1,
@@ -1130,7 +1229,7 @@
     {
       "name": "NeuraFlash",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 67,
       "roles": 4,
       "match": 0,
@@ -1141,18 +1240,18 @@
     {
       "name": "Official web discovery",
       "status": "ok",
-      "checked": "2026-12-31T18:32:55+00:00",
-      "scanned": 4,
-      "roles": 4,
-      "match": 1,
-      "stretch": 2,
-      "review": 1,
+      "checked": "2026-12-31T19:32:46+00:00",
+      "scanned": 10,
+      "roles": 10,
+      "match": 3,
+      "stretch": 7,
+      "review": 0,
       "outside": 0
     },
     {
       "name": "Omni Design",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 56,
       "roles": 0,
       "match": 0,
@@ -1163,7 +1262,7 @@
     {
       "name": "Smartsheet",
       "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
+      "checked": "2026-12-31T19:31:04+00:00",
       "scanned": 77,
       "roles": 1,
       "match": 0,
@@ -1173,14 +1272,14 @@
     },
     {
       "name": "Veeva Systems",
-      "status": "ok",
-      "checked": "2026-12-31T18:31:06+00:00",
-      "scanned": 869,
-      "roles": 7,
+      "status": "error",
+      "checked": "2026-12-31T19:31:04+00:00",
+      "scanned": 0,
+      "roles": 0,
       "match": 0,
-      "stretch": 2,
+      "stretch": 0,
       "review": 0,
-      "outside": 5
+      "outside": 0
     }
   ]
 }

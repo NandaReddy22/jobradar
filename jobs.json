@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T06:31:34+00:00",
+  "last_run": "2026-12-31T06:56:30+00:00",
   "jobs": [
     {
       "id": "verified:search:20d53acf7d21891d59d4f5b6",
@@ -8,6 +8,7 @@
       "location": "Ahmedabad / Hyderabad, India (Hybrid)",
       "url": "https://www.targeteverest.com/job-offers/salesforce-developer-3-5-years-experience",
       "category": "Salesforce Developer",
+      "clouds": [],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": null,
@@ -23,6 +24,9 @@
       "location": "Ahmedabad / Hyderabad, India (Hybrid)",
       "url": "https://www.targeteverest.com/job-offers/salesforce-developer-service-cloud-3-5-years-experience",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Service Cloud"
+      ],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": null,
@@ -38,6 +42,7 @@
       "location": "Hyderabad, Telangana, India",
       "url": "https://osidigital.applytojob.com/apply/lbRJH0wLy2/Boomi-DeveloperEDI",
       "category": "Boomi",
+      "clouds": [],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": null,
@@ -53,6 +58,7 @@
       "location": "Bangalore, India",
       "url": "https://careers.capgemini.com/job/Bangalore-iPaas-Solution-Engineer-Boomi/1461626533",
       "category": "Boomi",
+      "clouds": [],
       "fit": "review",
       "experience": "Experience not stated",
       "posted": "2026-12-29",
@@ -68,11 +74,12 @@
       "location": "Bengaluru, India Office",
       "url": "https://job-boards.greenhouse.io/fictiv/jobs/8893930002",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [],
       "fit": "review",
       "experience": "Preferred experience includes 2.5 years; minimum unconfirmed",
       "posted": "2026-10-22T08:01:05-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -83,11 +90,12 @@
       "location": "Pune, India Office",
       "url": "https://job-boards.greenhouse.io/fictiv/jobs/8592720002",
       "category": "Salesforce Developer",
+      "clouds": [],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-06-15T13:15:33-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -98,11 +106,12 @@
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/purestorage/jobs/8398553",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [],
       "fit": "review",
       "experience": "Experience not stated",
       "posted": "2026-11-30T02:40:43-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -113,11 +122,14 @@
       "location": "Remote - India (Delhi/NCR, Hyderabad, Bangalore, Pune, Jaipur Only)",
       "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6298202004",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [
+        "Service Cloud"
+      ],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-12-17T11:32:19-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -128,11 +140,14 @@
       "location": "Remote - India (Bengaluru, Chennai, Gurugram, Hyderabad, Noida, or Pune Only)",
       "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6298208004",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Service Cloud"
+      ],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-12-17T11:36:18-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -143,11 +158,15 @@
       "location": "Remote - India (Bengaluru, Chennai, Gurugram, Hyderabad, Noida, or Pune Only)",
       "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6218552004",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud",
+        "Service Cloud"
+      ],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-10-06T15:27:13-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -158,11 +177,14 @@
       "location": "Remote - India (Bengaluru, Chennai, Gurugram, Hyderabad, Noida, or Pune Only)",
       "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6151412004",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Service Cloud"
+      ],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-08-24T10:09:34-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -173,11 +195,15 @@
       "location": "India",
       "url": "https://job-boards.eu.greenhouse.io/litmos/jobs/5075190101",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud",
+        "Service Cloud"
+      ],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": "2026-12-10T13:25:40-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -188,11 +214,12 @@
       "location": "Gurugram, India",
       "url": "https://job-boards.greenhouse.io/inizio/jobs/8508802",
       "category": "Boomi",
+      "clouds": [],
       "fit": "review",
       "experience": "Experience not stated",
       "posted": "2026-12-22T06:48:57-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -203,11 +230,12 @@
       "location": "Gurugram, India",
       "url": "https://job-boards.greenhouse.io/inizio/jobs/8508844",
       "category": "Boomi",
+      "clouds": [],
       "fit": "review",
       "experience": "Experience not stated",
       "posted": "2026-12-22T06:49:02-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -218,11 +246,12 @@
       "location": "India",
       "url": "https://job-boards.greenhouse.io/boomilp/jobs/6280502004",
       "category": "Boomi",
+      "clouds": [],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-12-09T09:34:15-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -233,11 +262,14 @@
       "location": "India",
       "url": "https://jobs.lever.co/thinkahead/5d265b59-fb4f-48f7-844c-cb68e4962bd5/apply",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud"
+      ],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -248,11 +280,14 @@
       "location": "India",
       "url": "https://jobs.lever.co/thinkahead/8101e71a-cba1-4843-ada4-76c9d5f822ae/apply",
       "category": "Salesforce Developer",
+      "clouds": [
+        "Sales Cloud"
+      ],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": null,
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -263,11 +298,14 @@
       "location": "India - Remote",
       "url": "https://job-boards.greenhouse.io/chainguard/jobs/4737470006",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [
+        "Sales Cloud"
+      ],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": "2026-12-29T12:07:31-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -278,11 +316,12 @@
       "location": "Bangalore, INDIA",
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8518388",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [],
       "fit": "stretch",
       "experience": "Minimum 3 years",
       "posted": "2026-12-29T03:07:29-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -293,11 +332,12 @@
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8521057002",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-04-25T13:14:06-04:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -308,11 +348,12 @@
       "location": "India - Pune",
       "url": "https://boards.eu.greenhouse.io/nice/jobs/5074035101?gh_jid=5074035101",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [],
       "fit": "match",
       "experience": "Includes 2.5 years",
       "posted": "2026-12-18T06:19:50-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     },
@@ -323,11 +364,12 @@
       "location": "India - Pune",
       "url": "https://boards.eu.greenhouse.io/nice/jobs/5072191101?gh_jid=5072191101",
       "category": "Salesforce Admin / Sales Cloud",
+      "clouds": [],
       "fit": "outside",
       "experience": "Minimum above 3 years",
       "posted": "2026-12-11T09:44:06-05:00",
       "first_seen": "2026-12-31T05:53:58+00:00",
-      "last_seen": "2026-12-31T06:30:55+00:00",
+      "last_seen": "2026-12-31T06:56:30+00:00",
       "stale": false,
       "evidence": []
     }
@@ -336,7 +378,7 @@
     {
       "name": "AHEAD",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 107,
       "roles": 2,
       "match": 0,
@@ -347,7 +389,7 @@
     {
       "name": "Boomi",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 43,
       "roles": 1,
       "match": 0,
@@ -358,7 +400,7 @@
     {
       "name": "Chainguard",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 87,
       "roles": 1,
       "match": 0,
@@ -369,7 +411,7 @@
     {
       "name": "Dataiku",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 32,
       "roles": 0,
       "match": 0,
@@ -380,7 +422,7 @@
     {
       "name": "Ethos",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 76,
       "roles": 1,
       "match": 0,
@@ -391,7 +433,7 @@
     {
       "name": "Everpure",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 451,
       "roles": 1,
       "match": 0,
@@ -402,7 +444,7 @@
     {
       "name": "Fictiv",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 106,
       "roles": 2,
       "match": 0,
@@ -413,7 +455,7 @@
     {
       "name": "Inizio",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 13,
       "roles": 2,
       "match": 0,
@@ -424,7 +466,7 @@
     {
       "name": "Litmos",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 14,
       "roles": 1,
       "match": 0,
@@ -435,7 +477,7 @@
     {
       "name": "NICE",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 149,
       "roles": 2,
       "match": 1,
@@ -446,7 +488,7 @@
     {
       "name": "NeuraFlash",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 67,
       "roles": 4,
       "match": 0,
@@ -468,7 +510,7 @@
     {
       "name": "Omni Design",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 56,
       "roles": 0,
       "match": 0,
@@ -479,7 +521,7 @@
     {
       "name": "Smartsheet",
       "status": "ok",
-      "checked": "2026-12-31T06:30:55+00:00",
+      "checked": "2026-12-31T06:56:30+00:00",
       "scanned": 78,
       "roles": 1,
       "match": 0,

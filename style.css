@@ -302,3 +302,32 @@ select{text-overflow:ellipsis}input::placeholder{color:var(--muted);opacity:.95}
  .jobs-grid{gap:12px}.job-card{padding:16px}
  .tag{font-size:13px}.job-title{margin:12px 0 10px}
 }
+
+/* Welcome spotlight: a restrained, neutral gradient, readable in both themes. */
+.welcome,.shell>.welcome{
+ background:linear-gradient(117deg,#161616 0%,#252525 50%,#484848 100%);
+ color:#fff;border:1px solid #484848;border-radius:16px;
+ padding:24px 25px 22px;min-height:190px;margin-bottom:22px;
+ align-items:center;box-shadow:0 5px 18px rgba(0,0,0,.07)
+}
+:root[data-theme=dark] .welcome{
+ background:linear-gradient(117deg,#222 0%,#343434 50%,#535353 100%);
+ border-color:#646464;box-shadow:none
+}
+.welcome-content{width:100%;max-width:100%}
+.welcome .eyebrow{color:#dedede;font-size:13px;font-weight:550;letter-spacing:.035em}
+.welcome h1,.shell>.welcome h1{color:#fff;font-size:clamp(32px,3.8vw,41px);line-height:1.13;margin:7px 0 9px;font-weight:690;letter-spacing:-.045em}
+.welcome .welcome-copy{color:#e4e4e4;max-width:100%;font-size:15px;line-height:1.5;margin:0 0 14px}
+.welcome .feed-health{display:block;color:#e8e8e8;border-top:1px solid rgba(255,255,255,.23);padding-top:11px;margin-top:4px;font-size:12px;font-weight:500;line-height:1.45}
+.welcome .summit-art{display:none}
+@media(min-width:1000px){
+ .shell{grid-template-columns:minmax(0,0.97fr) minmax(0,1.53fr);column-gap:34px}
+ .shell>.welcome{align-items:center;min-height:190px;margin:0 0 26px}
+ .shell>.overview-panel{align-self:center;margin:0 0 26px}
+}
+@media(max-width:680px){
+ .welcome,.shell>.welcome{padding:18px 19px 16px;min-height:0;border-radius:13px;margin-bottom:22px}
+ .welcome h1,.shell>.welcome h1{font-size:32px;margin:5px 0 7px}
+ .welcome .welcome-copy{font-size:14px;margin-bottom:9px}
+ .welcome .feed-health{font-size:12px;padding-top:9px;line-height:1.45}
+}

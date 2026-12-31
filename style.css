@@ -229,3 +229,76 @@ select{text-overflow:ellipsis}input::placeholder{color:var(--muted);opacity:.95}
  .browse-panel{padding:11px;margin-bottom:12px}
  .results-heading{margin-top:0}
 }
+
+/* Airy workspace: controls and listings have independent visual space. */
+.workspace-layout{display:block}
+.filter-pane,.results-pane{min-width:0}
+.shell{max-width:1280px}.nav-inner{max-width:1280px}
+.overview-panel{margin-bottom:28px}
+.summary-grid{gap:12px}
+.stat-tile,.stat-tile:first-child,.stat-tile:last-child{border-radius:12px;padding:15px 16px;min-height:101px}
+.stat-tile[aria-pressed=true]{padding:14px 15px}
+.browse-panel{border-radius:12px;margin-bottom:22px}
+.results-heading{margin-bottom:16px;padding-bottom:13px}
+.jobs-grid{gap:16px}
+.job-card{padding:20px;border-radius:12px}
+.job-title{margin:12px 0 10px}
+.tags{gap:8px;margin-bottom:14px}
+.job-dates{padding-top:12px}
+.actions{margin-top:12px;gap:10px}
+@media(min-width:1000px){
+ .shell{padding:29px 40px 45px;grid-template-columns:minmax(0,0.8fr) minmax(0,1.5fr);column-gap:48px;row-gap:0}
+ .nav-inner{padding:13px 40px}
+ .shell>.welcome{padding:8px 0 14px;min-height:150px}
+ .shell>.overview-panel{margin-bottom:35px}
+ .overview-heading{margin-bottom:8px}
+ .welcome-copy{font-size:15px;margin-bottom:9px}
+ .workspace-layout{display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:36px;align-items:start;padding-top:24px;border-top:1px solid var(--line)}
+ .filter-pane{position:sticky;top:86px;align-self:start;max-height:calc(100vh - 102px);overflow-y:auto;scrollbar-width:thin;padding-bottom:7px}
+ .filter-pane .explore-heading{margin:0 0 15px;padding:0 2px}
+ .filter-pane .browse-panel{padding:18px;margin:0}
+ .family-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:21px}
+ .family-tab{font-size:14px;min-height:48px;padding:9px 10px;gap:5px}
+ .family-count{min-width:22px;font-size:12px}
+ .primary-filters{display:grid;grid-template-columns:1fr;gap:17px}
+ .extra-filters{margin-top:17px;border-top:1px solid var(--line);padding-top:6px}
+ .extra-filters .filters{grid-template-columns:1fr;gap:13px;padding-top:14px}
+ .results-heading{margin-top:0;margin-bottom:18px;min-height:44px;padding-bottom:12px}
+ .results-heading h2{font-size:23px}
+ .jobs-grid{grid-template-columns:1fr;gap:16px}
+ .job-card{padding:21px 23px}
+ .job-top{align-items:center}
+ .job-title{font-size:21px;margin:15px 0 11px}
+ .tags{gap:8px;margin-bottom:14px}
+ .job-dates{padding-top:12px}
+ .actions{margin-top:13px;justify-content:flex-start}
+ .actions .button{flex:0 0 auto;min-width:156px}
+ .actions button{min-width:75px}
+}
+@media(max-width:999px){
+ .shell{padding:22px 20px 32px}
+ .welcome{margin-bottom:15px;padding-bottom:12px}
+ .overview-panel{margin-bottom:25px}
+ .browse-panel{padding:16px;margin-bottom:25px}
+ .family-tabs{gap:8px;margin-bottom:15px}
+ .primary-filters{gap:13px}
+ .job-card{padding:19px}
+}
+@media(max-width:680px){
+ .shell{padding:20px 16px 30px}
+ .welcome{margin-bottom:10px;padding:0 0 12px}
+ .overview-heading{margin-bottom:8px}
+ .summary-grid{gap:8px}
+ .stat-tile,.stat-tile:first-child,.stat-tile:last-child{min-height:66px;padding:10px 11px}
+ .stat-tile[aria-pressed=true]{padding:9px 10px}
+ .overview-panel{margin-bottom:25px}
+ .explore-heading{margin-bottom:10px}
+ .browse-panel{padding:13px;margin-bottom:24px}
+ .family-tabs{gap:6px;margin-bottom:14px}
+ .family-tab{min-height:53px}
+ .primary-filters{gap:10px}
+ .extra-filters{margin-top:8px}
+ .results-heading{margin-bottom:12px;gap:8px;padding-bottom:12px}
+ .jobs-grid{gap:12px}.job-card{padding:16px}
+ .tag{font-size:13px}.job-title{margin:12px 0 10px}
+}

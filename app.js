@@ -56,6 +56,18 @@ const CLOUDS=['Sales Cloud','Service Cloud','Health Cloud'];
 function clouds(j){return !j.category.startsWith('Salesforce')?[]:Array.isArray(j.clouds)?j.clouds.filter(x=>CLOUDS.includes(x)):CLOUDS.filter(x=>new RegExp('\\b'+x+'\\b','i').test(j.title));}
 function cloudMatches(j,c){return c==='all'||(c==='unknown'?j.category.startsWith('Salesforce')&&!clouds(j).length:clouds(j).includes(c));}
 function roleLabel(j){return j.category==='Salesforce Admin / Sales Cloud'?'Salesforce Admin / Analyst':j.category;}
+const FAMILIES=['all','salesforce','boomi','veeva'];
+const FAMILY_LABELS={all:'All roles',salesforce:'Salesforce',boomi:'Boomi',veeva:'Veeva'};
+let family='all';
+function jobFamily(category){const lower=String(category||'').toLowerCase();return lower.startsWith('salesforce')?'salesforce':lower==='boomi'?'boomi':lower.startsWith('veeva')?'veeva':'other';}
+function familyMatches(j,family){return family==='all'||jobFamily(j.category)===family;}
+function setFamily(next){
+ if(!FAMILIES.includes(next))return;
+ family=next;$('category').value='all';$('cloud').value='all';
+ for(const option of $('category').options){const visible=option.value==='all'||next==='all'||jobFamily(option.value)===next;option.hidden=!visible;option.disabled=!visible;}
+ $('role-control').hidden=next==='boomi';$('cloud-control').hidden=next==='boomi'||next==='veeva';
+ for(const btn of $('family-tabs').querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn.dataset.family===next));
+}
 function companyInitials(name){return String(name||'Company').trim().split(/\s+/).slice(0,2).map(x=>x[0]?.toUpperCase()||'').join('')||'O'}
 function validLink(s){try{let u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}}
 async function refresh(){try{let r=await fetch('./jobs.json',{cache:'no-store'});if(!r.ok)throw Error(r.status);feed=await r.json();render();}catch(e){$('health').textContent='Feed unavailable · Try refreshing';}finally{$('reload').disabled=false;$('reload').textContent='Refresh listings';}}
@@ -70,11 +82,14 @@ function render(){
  ['Needs review',jobs.filter(j=>j.fit==='review'&&!j.stale).length,'review','Requirements to check']];
  $('stats').replaceChildren(...counts.map(([k,v,cl,sub])=>{let x=node('div',null,'stat-tile stat-'+cl);let line=node('div',null,'stat-top');line.append(node('span',k),node('span',null,'stat-indicator'));x.append(line,node('strong',v),node('small',sub));return x;}));
  let f=$('fit').value,c=$('category').value,cloud=$('cloud').value,q=$('query').value.trim().toLowerCase(),age=$('age').value,sort=$('sort').value,at=Date.now();
- let rows=jobs.filter(j=>(f==='all'||(f==='eligible'?['match','stretch'].includes(j.fit):f===j.fit))&&(c==='all'||j.category===c)&&cloudMatches(j,cloud)&&ageMatches(j.posted,age,at)&&[j.company,j.title,j.location,roleLabel(j),...clouds(j)].join(' ').toLowerCase().includes(q));
+ let scoped=jobs.filter(j=>(f==='all'||(f==='eligible'?['match','stretch'].includes(j.fit):f===j.fit))&&ageMatches(j.posted,age,at)&&[j.company,j.title,j.location,roleLabel(j),...clouds(j)].join(' ').toLowerCase().includes(q));
+ for(const key of FAMILIES)$('count-'+key).textContent=scoped.filter(j=>familyMatches(j,key)).length;
+ let rows=scoped.filter(j=>familyMatches(j,family)&&(c==='all'||j.category===c)&&cloudMatches(j,cloud));
+ $('results-title').textContent=family==='all'?'Matching opportunities':FAMILY_LABELS[family]+' opportunities';
  rows.sort((a,b)=>Number(a.stale)-Number(b.stale)||(sort==='posted'?byNewest(a,b,'posted',at):sort==='discovered'?byNewest(a,b,'first_seen',at):({match:0,stretch:1,review:2,outside:3}[a.fit]-{match:0,stretch:1,review:2,outside:3}[b.fit]))||byNewest(a,b,'first_seen',at));
- $('result-count').textContent=rows.length+' of '+jobs.length+' roles shown';
+ $('result-count').textContent=rows.length+' of '+jobs.filter(j=>familyMatches(j,family)).length+' roles shown';
  $('jobs').replaceChildren();
- if(!rows.length){const box=node('div',null,'empty-state');box.append(node('div','◎','empty-icon'),node('h3','No matching opportunities yet'),node('p','Try widening your experience or posting-age filters. The radar checks for new openings every hour.'));$('jobs').append(box);}
+ if(!rows.length){const box=node('div',null,'empty-state');box.append(node('div','◎','empty-icon'),node('h3','No matching opportunities yet'),node('p','Try widening your experience or posting-age filters. Onward checks for new openings every hour.'));$('jobs').append(box);}
  for(let j of rows){
   let a=node('article',null,'job-card'),tags=node('div',null,'tags');
   const top=node('div',null,'job-top');const company=node('div',null,'company-ident');company.append(node('span',companyInitials(j.company),'company-logo'));const info=node('div');info.append(node('strong',j.company,'company-name'),node('span',j.location,'job-location'));company.append(info);top.append(company);const fresh=postingAgeMs(j.posted,at);top.append(node('span',postedLabel(j,at),fresh!==null&&fresh<=7*DAY_MS?'age-chip recent':'age-chip'));
@@ -90,7 +105,8 @@ function render(){
  }
  $('sources').replaceChildren(...feed.sources.map(s=>{let x=node('div',null,'source');x.append(node('strong',s.name+' · '+s.status),node('span',s.status==='ok'?s.scanned+' scanned · '+s.roles+' relevant · '+s.match+' match · '+s.stretch+' stretch · '+s.review+' review':s.error||'Error'));return x;}));
 }
+for(const btn of $('family-tabs').querySelectorAll('button'))btn.addEventListener('click',()=>{setFamily(btn.dataset.family);render();});
 for(let id of ['query','category','cloud','fit','age','sort'])$(id).addEventListener('input',render);
 $('reload').addEventListener('click',()=>{$('reload').disabled=true;$('reload').textContent='Refreshing…';refresh();});
- $('reset-filters').addEventListener('click',()=>{$('query').value='';$('category').value='all';$('cloud').value='all';$('fit').value='eligible';$('age').value='all';$('sort').value='fit';if($('mark'))$('mark').value='open';render();});
+ $('reset-filters').addEventListener('click',()=>{$('query').value='';setFamily('all');$('fit').value='eligible';$('age').value='all';$('sort').value='fit';if($('mark'))$('mark').value='open';render();});
  initTheme();renderGreeting();refresh();setInterval(refresh,60000);

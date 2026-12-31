@@ -137,3 +137,57 @@ body{background:var(--bg)}
 .actions .button:hover{background:var(--action-hover)}
 .section-kicker{letter-spacing:.12em}
 @media(max-width:680px){.welcome{min-height:235px}.brand-art{opacity:.25}.welcome-copy{max-width:94%}}
+
+/* Summit: a minimal editorial palette, built around progress and achievement. */
+:root {
+ --bg:#f7f6f2;--panel:#ffffff;--panel-subtle:#f5f3ef;
+ --text:#282622;--muted:#625d54;--line:#e1ddd5;
+ --blue:#785222;--blue-soft:#f4ecde;--green:#526249;--green-soft:#e9eee5;
+ --amber:#825018;--amber-soft:#f7ead4;--violet:#685e50;--violet-soft:#efede8;
+ --shadow:0 5px 18px rgba(41,35,26,.04);--nav:#ffffff;--nav-text:#282622;
+ --nav-muted:#625d54;--nav-border:#e1ddd5;--action:#302d28;--action-hover:#4d4538;
+ --focus:#8c662a;--hero:#f2eadc;--hero-border:#e5d7bf;--hero-text:#282622;
+ --hero-muted:#625b4d;--gold:#a77537;--art:#bfa57b;--art-line:#65543d;--sun:#c79b55;
+}
+:root[data-theme=dark] {
+ --bg:#151412;--panel:#211f1c;--panel-subtle:#2b2823;
+ --text:#f2eee6;--muted:#c3b9a9;--line:#443e34;
+ --blue:#e4c498;--blue-soft:#443727;--green:#c3d1b7;--green-soft:#354034;
+ --amber:#f0cea0;--amber-soft:#4e3a24;--violet:#d5cec1;--violet-soft:#3b3730;
+ --shadow:0 5px 18px rgba(0,0,0,.12);--nav:#1b1916;--nav-text:#f2eee6;
+ --nav-muted:#c3b9a9;--nav-border:#443e34;--action:#d8b77f;--action-hover:#e9ca93;
+ --focus:#e4c498;--hero:#30271d;--hero-border:#53432c;--hero-text:#f2eee6;
+ --hero-muted:#d6c7af;--gold:#e4c498;--art:#62503a;--art-line:#b9a483;--sun:#e0b46e;
+}
+body{background:var(--bg)}
+.topbar{background:var(--nav);border-color:var(--nav-border)}
+.brand{color:var(--nav-text)}.brand-kicker{color:var(--nav-muted);letter-spacing:.11em}
+.brand-dot{color:var(--gold)}
+.theme-button,.text-button{color:var(--text);background:var(--panel);border-color:var(--line)}
+.theme-button:hover,.text-button:hover{background:var(--panel-subtle)}
+.refresh-button,.actions .button{color:#fff;background:var(--action);border-color:var(--action);box-shadow:none}
+:root[data-theme=dark] .refresh-button,:root[data-theme=dark] .actions .button{color:#292218}
+.refresh-button:hover,.actions .button:hover{background:var(--action-hover)}
+.welcome{background:var(--hero);border:1px solid var(--hero-border);box-shadow:none;min-height:252px}
+.welcome h1{color:var(--hero-text);font-weight:720}
+.welcome-copy,.eyebrow{color:var(--hero-muted)}
+.signal-dot{background:var(--gold)}.divider{background:var(--gold)}
+.feed-health{background:var(--panel);color:var(--muted);border:1px solid var(--hero-border)}
+.summit-art{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:32%;max-width:350px;pointer-events:none}
+.summit-art svg{display:block;width:100%;height:auto}
+.summit-art .sun{fill:var(--sun);opacity:.87}
+.summit-art .far-mountain{fill:var(--art);opacity:.35}
+.summit-art .near-mountain{fill:var(--art);opacity:.57}
+.summit-art .summit-line{stroke:var(--art-line)}
+.summit-art .horizon{stroke:var(--art);opacity:.7}
+.stat-tile{border:1px solid var(--line);box-shadow:none}
+.stat-tile strong{color:var(--text)}
+.stat-all .stat-indicator{background:var(--gold)}
+.stat-match .stat-indicator{background:var(--green)}
+.stat-stretch .stat-indicator{background:var(--violet)}
+.stat-review .stat-indicator{background:var(--amber)}
+.company-logo{color:var(--blue);background:var(--blue-soft)}
+.job-card:hover{border-color:var(--gold);box-shadow:0 5px 16px rgba(41,35,26,.07)}
+.filters,.job-card,.source-panel{box-shadow:none}
+@media(max-width:1000px){.summit-art{right:3%;width:28%}}
+@media(max-width:680px){.summit-art{width:155px;right:-13px;top:15px;transform:none;opacity:.22}.welcome-content{max-width:100%}.welcome-copy{max-width:96%}.welcome{min-height:235px}}

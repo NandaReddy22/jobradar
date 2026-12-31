@@ -53,8 +53,8 @@ function initTheme(){
  $('theme-toggle').addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';setTheme(next);try{localStorage.setItem('jobradar-theme',next)}catch{}});
 }
 const CLOUDS=['Sales Cloud','Service Cloud','Health Cloud'];
-function clouds(j){return j.category==='Boomi'?[]:Array.isArray(j.clouds)?j.clouds.filter(x=>CLOUDS.includes(x)):CLOUDS.filter(x=>new RegExp('\\b'+x+'\\b','i').test(j.title));}
-function cloudMatches(j,c){return c==='all'||(c==='unknown'?j.category!=='Boomi'&&!clouds(j).length:clouds(j).includes(c));}
+function clouds(j){return !j.category.startsWith('Salesforce')?[]:Array.isArray(j.clouds)?j.clouds.filter(x=>CLOUDS.includes(x)):CLOUDS.filter(x=>new RegExp('\\b'+x+'\\b','i').test(j.title));}
+function cloudMatches(j,c){return c==='all'||(c==='unknown'?j.category.startsWith('Salesforce')&&!clouds(j).length:clouds(j).includes(c));}
 function roleLabel(j){return j.category==='Salesforce Admin / Sales Cloud'?'Salesforce Admin / Analyst':j.category;}
 function companyInitials(name){return String(name||'Company').trim().split(/\s+/).slice(0,2).map(x=>x[0]?.toUpperCase()||'').join('')||'JR'}
 function validLink(s){try{let u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}}

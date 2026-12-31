@@ -76,29 +76,31 @@ function render(){
  const health=feed.sources.filter(x=>x.status==='ok').length;
  $('health').textContent=feed.last_run?'●  '+health+'/'+feed.sources.length+' sources responding  ·  Updated '+date(feed.last_run):'Awaiting first collection';
  let jobs=feed.jobs,counts=[
- ['Total tracked',jobs.length,'all','All recorded opportunities'],
- ['Experience match',jobs.filter(j=>j.fit==='match'&&!j.stale).length,'match','Includes 2.5 years'],
+ ['All jobs',jobs.length,'all','Includes outside target'],
+ ['Experience match',jobs.filter(j=>j.fit==='match'&&!j.stale).length,'match','2.5 years'],
  ['3-year stretch',jobs.filter(j=>j.fit==='stretch'&&!j.stale).length,'stretch','Minimum 3 years'],
- ['Needs review',jobs.filter(j=>j.fit==='review'&&!j.stale).length,'review','Requirements to check']];
- $('stats').replaceChildren(...counts.map(([k,v,cl,sub])=>{let x=node('div',null,'stat-tile stat-'+cl);let line=node('div',null,'stat-top');line.append(node('span',k),node('span',null,'stat-indicator'));x.append(line,node('strong',v),node('small',sub));return x;}));
+ ['Needs review',jobs.filter(j=>j.fit==='review'&&!j.stale).length,'review','Unclear experience']];
+ $('stats').replaceChildren(...counts.map(([k,v,cl,sub])=>{let x=node('button',null,'stat-tile stat-'+cl);x.type='button';x.setAttribute('aria-pressed',String($('fit').value===cl));x.setAttribute('aria-label',k+': '+v+' jobs');x.addEventListener('click',()=>{resetFilters();$('fit').value=cl;if($('mark'))$('mark').value='all';render();$('results-title').scrollIntoView({block:'start',behavior:'instant'});});let line=node('div',null,'stat-top');line.append(node('span',k),node('span',null,'stat-indicator'));x.append(line,node('strong',v),node('small',sub));return x;}));
  let f=$('fit').value,c=$('category').value,cloud=$('cloud').value,q=$('query').value.trim().toLowerCase(),age=$('age').value,sort=$('sort').value,at=Date.now();
  let scoped=jobs.filter(j=>(f==='all'||(f==='eligible'?['match','stretch'].includes(j.fit):f===j.fit))&&ageMatches(j.posted,age,at)&&[j.company,j.title,j.location,roleLabel(j),...clouds(j)].join(' ').toLowerCase().includes(q));
  for(const key of FAMILIES)$('count-'+key).textContent=scoped.filter(j=>familyMatches(j,key)).length;
  let rows=scoped.filter(j=>familyMatches(j,family)&&(c==='all'||j.category===c)&&cloudMatches(j,cloud));
- $('results-title').textContent=family==='all'?'Matching opportunities':FAMILY_LABELS[family]+' opportunities';
+ const extra=Number(c!=='all')+Number(cloud!=='all')+Number(age!=='all')+Number(Boolean($('mark')&&$('mark').value!=='open'));$('filter-badge').textContent=extra?extra+' active':'';
+ $('results-title').textContent=family==='all'?'Job opportunities':FAMILY_LABELS[family]+' opportunities';
  rows.sort((a,b)=>Number(a.stale)-Number(b.stale)||(sort==='posted'?byNewest(a,b,'posted',at):sort==='discovered'?byNewest(a,b,'first_seen',at):({match:0,stretch:1,review:2,outside:3}[a.fit]-{match:0,stretch:1,review:2,outside:3}[b.fit]))||byNewest(a,b,'first_seen',at));
- $('result-count').textContent=rows.length+' of '+jobs.filter(j=>familyMatches(j,family)).length+' roles shown';
+ $('result-count').textContent=rows.length+' '+(rows.length===1?'job':'jobs')+' shown';
  $('jobs').replaceChildren();
- if(!rows.length){const box=node('div',null,'empty-state');box.append(node('div','◎','empty-icon'),node('h3','No matching opportunities yet'),node('p','Try widening your experience or posting-age filters. Onward checks for new openings every hour.'));$('jobs').append(box);}
+ if(!rows.length){const box=node('div',null,'empty-state');box.append(node('h3','No jobs match these filters'),node('p','Try a different search or clear your filters.'));let clear=node('button','Clear filters','text-button');clear.type='button';clear.addEventListener('click',()=>{resetFilters();render();});box.append(clear);$('jobs').append(box);}
  for(let j of rows){
   let a=node('article',null,'job-card'),tags=node('div',null,'tags');
   const top=node('div',null,'job-top');const company=node('div',null,'company-ident');company.append(node('span',companyInitials(j.company),'company-logo'));const info=node('div');info.append(node('strong',j.company,'company-name'),node('span',j.location,'job-location'));company.append(info);top.append(company);const fresh=postingAgeMs(j.posted,at);top.append(node('span',postedLabel(j,at),fresh!==null&&fresh<=7*DAY_MS?'age-chip recent':'age-chip'));
   tags.append(node('span',j.experience,'tag '+j.fit),node('span',roleLabel(j),'tag'));for(const c of clouds(j))tags.append(node('span',c,'tag'));
+  if(IS_PRIVATE&&j.mark&&j.mark!=='new')tags.append(node('span',j.mark[0].toUpperCase()+j.mark.slice(1),'tag mark-state'));
   if(j.stale)tags.append(node('span','Source failed — reverify','tag review'));
-  a.append(top,node('h2',j.title,'job-title'),tags);
+  a.append(top,node('h3',j.title,'job-title'),tags);
  const dates=node('div',null,'job-dates');
- dates.append(node('span',postingAgeMs(j.posted,at)===null?'Posting date not provided':'Posted: '+date(j.posted)),node('span',discoveryLabel(j,at)+' · '+date(j.first_seen)));a.append(dates);
-  if(j.evidence.length){let d=node('details',null,'evidence');d.append(node('summary','Experience evidence'));let ul=node('ul');for(let t of j.evidence)ul.append(node('li',t));d.append(ul);a.append(d);}
+ dates.append(node('span',discoveryLabel(j,at)));a.append(dates);
+  if(j.evidence?.length){let d=node('details',null,'evidence');d.append(node('summary','Experience evidence'));let ul=node('ul');for(let t of j.evidence)ul.append(node('li',t));d.append(ul);a.append(d);}
   let actions=node('div',null,'actions');
   if(validLink(j.url)){let link=node('a','View & apply','button');link.href=j.url;link.target='_blank';link.rel='noopener noreferrer';actions.append(link);}
   a.append(actions);$('jobs').append(a);
@@ -108,5 +110,6 @@ function render(){
 for(const btn of $('family-tabs').querySelectorAll('button'))btn.addEventListener('click',()=>{setFamily(btn.dataset.family);render();});
 for(let id of ['query','category','cloud','fit','age','sort'])$(id).addEventListener('input',render);
 $('reload').addEventListener('click',()=>{$('reload').disabled=true;$('reload').textContent='Refreshing…';refresh();});
- $('reset-filters').addEventListener('click',()=>{$('query').value='';setFamily('all');$('fit').value='eligible';$('age').value='all';$('sort').value='fit';if($('mark'))$('mark').value='open';render();});
+ function resetFilters(){ $('query').value='';setFamily('all');$('fit').value='eligible';$('age').value='all';$('sort').value='fit';if($('mark'))$('mark').value='open';if($('extra-filters'))$('extra-filters').open=false;}
+ $('reset-filters').addEventListener('click',()=>{resetFilters();render();});
  initTheme();renderGreeting();refresh();setInterval(refresh,60000);

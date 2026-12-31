@@ -153,3 +153,79 @@ select{text-overflow:ellipsis}input::placeholder{color:var(--muted);opacity:.95}
  .results-heading{display:block}.results-heading h2{font-size:19px;margin-bottom:5px}
  .results-bar{padding:0}.results-hint{font-size:11px}
 }
+
+/* Browse-first layout: compact overview, obvious actions, optional filters. */
+.shell{max-width:1160px;padding-top:20px}
+.nav-inner{max-width:1160px;padding-block:11px}
+.welcome{min-height:0;padding:5px 0 14px;border:0}
+.welcome h1{font-size:clamp(28px,3.6vw,40px);margin:6px 0 5px}
+.eyebrow{gap:7px}.eyebrow .signal-dot,.eyebrow .divider,.eyebrow span:nth-child(2){display:none}
+.welcome-copy{margin:0 0 7px;font-size:15px}
+.feed-health{font-size:13px}
+.summit-art{width:125px;right:10px;opacity:.65}
+.overview-panel{padding:0;border:0;background:transparent;margin:0 0 22px}
+.overview-heading{margin-bottom:7px}
+.overview-heading h2{font-size:15px}.overview-heading span{font-size:12px}
+.summary-grid{gap:8px}
+.stat-tile,.stat-tile:first-child,.stat-tile:last-child{border:1px solid var(--line);border-radius:9px;min-height:82px;padding:10px 13px;background:var(--panel);color:var(--text);text-align:left;gap:4px}
+.stat-tile:hover{border-color:var(--focus);background:var(--subtle)}
+.stat-tile[aria-pressed=true]{border:2px solid var(--text);padding:9px 12px}
+.stat-top{font-size:14px;color:var(--text)}.stat-tile strong{font-size:28px}.stat-tile small{font-size:12px;line-height:1.3}
+.explore-heading{align-items:center;margin-bottom:8px}.explore-heading h2{margin:0;font-size:21px}
+.text-button{min-height:42px;padding:8px 12px}
+.browse-panel{padding:12px;margin:0 0 16px}
+.family-tabs{margin:0 0 12px;gap:6px}
+.family-tab{min-height:44px;font-size:14px;border-radius:7px;padding:9px 12px}
+.family-count{min-width:24px;font-size:12px}
+.primary-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+.primary-filters label,.filters label,.sort-control{font-size:14px}
+.primary-filters input,.primary-filters select,.filters select{min-height:45px;font-size:16px}
+.extra-filters{margin-top:9px}
+.extra-filters summary{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14px;font-weight:650;min-height:44px;padding:5px 2px;list-style:none}
+.extra-filters summary::-webkit-details-marker{display:none}.expand-icon{font-size:21px;line-height:1;margin-left:auto}.extra-filters[open] .expand-icon{transform:rotate(45deg)}
+.filter-badge:not(:empty){padding:3px 7px;border-radius:20px;background:var(--subtle);border:1px solid var(--line);font-size:12px}
+.extra-filters .filters{border-top:1px solid var(--line);padding-top:10px;margin:0 1px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.results-heading{align-items:center;margin-bottom:10px;padding-bottom:8px;scroll-margin-top:72px}
+.results-heading h2{font-size:20px;scroll-margin-top:76px}.results-bar{align-items:center;gap:13px}
+.sort-control{flex-direction:row;align-items:center;font-weight:500;white-space:nowrap;color:var(--muted)}.sort-control select{min-height:40px;width:auto;font-size:14px}
+.jobs-grid{gap:9px}
+.job-card{padding:15px;border-radius:9px}
+.job-top{align-items:flex-start}
+.company-logo{width:34px;height:34px;border-radius:7px}.company-name{font-size:15px}.job-location{font-size:14px}
+.age-chip{max-width:43%;white-space:normal;font-size:12px;font-weight:500;padding:4px 6px}
+.job-title{font-size:20px;margin:10px 0 8px;line-height:1.3}
+.tags{margin-bottom:9px;gap:5px}.tag{padding:4px 7px;font-size:13px;border-radius:5px}.tag.match{background:var(--text);color:var(--panel);border-color:var(--text)}.mark-state{border:1px solid var(--text);color:var(--text)}
+.job-dates{padding-top:8px;font-size:13px;display:block}
+.actions{margin-top:9px;gap:6px}.actions .button{min-height:44px;flex:1;white-space:nowrap;font-size:14px}.actions button{min-height:44px;font-size:14px;padding:7px 10px}
+.empty-state .text-button{margin-top:12px}
+.privacy-note{margin:12px 0 2px;font-size:13px}
+@media(max-width:800px){.extra-filters .filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+ .shell{padding:12px 12px 22px}.nav-inner{padding:9px 12px}.nav-actions button{min-height:44px;font-size:12px}
+ .welcome{padding:0 0 10px}.welcome-content{max-width:100%}.welcome h1{font-size:30px;margin:2px 0 4px}.welcome-copy{font-size:14px;max-width:100%;margin:0 0 5px}.summit-art{display:none}.feed-health{font-size:12px}
+ .overview-panel{padding:0;margin-bottom:15px}.overview-heading{margin-bottom:5px}.overview-heading span{font-size:11px}
+ .summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .stat-tile,.stat-tile:first-child,.stat-tile:last-child{position:relative;min-height:53px;padding:8px 9px;gap:2px;justify-content:center}.stat-tile[aria-pressed=true]{padding:7px 8px}
+ .stat-top{font-size:13px;line-height:1.2}.stat-tile strong{font-size:23px}.stat-tile small{display:none}
+ .explore-heading{margin-bottom:6px}.explore-heading h2{font-size:19px}
+ .browse-panel{padding:9px;margin-bottom:11px}
+ .family-tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-bottom:9px}
+ .family-tab{flex-direction:column;justify-content:center;gap:3px;font-size:12px;min-height:52px;padding:5px 3px;text-align:center}.family-count{font-size:11px;min-width:20px;padding:0 4px}
+ .primary-filters{grid-template-columns:minmax(0,1fr);gap:6px}.primary-filters label{font-size:13px}
+ .extra-filters{margin-top:3px}.extra-filters summary{min-height:39px}
+ .extra-filters .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.extra-filters .filters label:first-child{grid-column:auto}
+ .results-heading{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}.results-heading h2{font-size:19px;margin-bottom:0}.results-bar{width:100%;justify-content:space-between;font-size:13px}.sort-control{font-size:13px}.sort-control select{max-width:150px;font-size:13px}
+ .job-card{padding:13px}.job-title{font-size:18px}.company-name{font-size:15px}.job-location{font-size:13px}.actions .button{flex:1 0 100%}.actions button{flex:1}
+}
+@media(max-width:360px){.family-tab{font-size:11px}.brand-kicker{display:none}.nav-actions button{padding-inline:7px}.welcome h1{font-size:27px}}
+/* Desktop: greeting and quick overview share a compact top row. */
+@media(min-width:1000px){
+ .shell{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.5fr);column-gap:28px;align-items:start}
+ .shell> *{grid-column:1/-1}
+ .shell>.welcome{grid-column:1;min-height:142px;padding:4px 0 10px;align-items:start}
+ .welcome-content{max-width:100%}.welcome h1{font-size:34px}.welcome-copy{max-width:95%;font-size:14px}.summit-art{display:none}.feed-health{line-height:1.45}
+ .shell>.overview-panel{grid-column:2;margin:0 0 19px}
+ .overview-heading{padding:2px 0 4px}.stat-tile,.stat-tile:first-child,.stat-tile:last-child{min-height:106px;justify-content:center}
+ .browse-panel{padding:11px;margin-bottom:12px}
+ .results-heading{margin-top:0}
+}

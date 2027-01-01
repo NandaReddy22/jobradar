@@ -38,14 +38,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .refresh-button:hover,.actions .button:hover{background:var(--button-hover)}
 .refresh-button:disabled{opacity:.65;cursor:wait}
 .shell{max-width:1330px;margin:0 auto;padding:28px 36px 40px}
-.welcome{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:175px;padding:24px 34px;border-radius:20px;color:#35231b;border:1px solid #eac8b4;background:radial-gradient(ellipse at 92% 0%,rgba(255,184,124,.44),transparent 58%),linear-gradient(115deg,#fff9ee 0%,#fce6d5 58%,#efbe9f 100%);box-shadow:0 7px 23px rgba(124,71,37,.10)}
-:root[data-theme=dark] .welcome{background:radial-gradient(ellipse at 90% 0%,rgba(223,131,84,.23),transparent 60%),linear-gradient(115deg,#35221b,#533022 58%,#79482e);border-color:#8e5e43;color:#fff}
+.welcome{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:175px;padding:24px 34px;border-radius:20px;color:#34454b;border:1px solid #e4d8cc;background:radial-gradient(ellipse at 92% 0%,rgba(242,214,186,.28),transparent 58%),linear-gradient(115deg,#faf7ee 0%,#f5ece2 58%,#ead6c5 100%);box-shadow:0 7px 23px rgba(52,69,75,.055)}
+:root[data-theme=dark] .welcome{background:radial-gradient(ellipse at 90% 0%,rgba(219,188,158,.12),transparent 60%),linear-gradient(115deg,#293438,#3b3d38 58%,#55463c);border-color:#615a4e;color:#fff}
 .welcome-content{position:relative;z-index:1;max-width:75%;width:100%}
-.eyebrow{display:flex;gap:8px;align-items:center;color:#77503d;font-weight:550;font-size:14px;letter-spacing:.015em}
+.eyebrow{display:flex;gap:8px;align-items:center;color:#59646b;font-weight:550;font-size:14px;letter-spacing:.015em}
 .eyebrow .signal-dot,.eyebrow .divider,.eyebrow span:nth-child(2){display:none}
-.welcome h1{font-size:clamp(34px,4.4vw,49px);font-weight:670;line-height:1.12;letter-spacing:-.055em;margin:5px 0 8px;color:#35231b}
-.welcome-copy{font-size:16px;line-height:1.45;color:#5f4233;margin:0 0 16px;max-width:600px}
-.feed-health{display:inline-flex;align-items:center;font-size:13px;font-weight:500;color:#654534;border:1px solid #b5755038;padding:6px 11px;border-radius:8px;background:#ffffff70;max-width:100%;line-height:1.45}
+.welcome h1{font-size:clamp(34px,4.4vw,49px);font-weight:670;line-height:1.12;letter-spacing:-.055em;margin:5px 0 8px;color:#34454b}
+.welcome-copy{font-size:16px;line-height:1.45;color:#46565f;margin:0 0 16px;max-width:600px}
+.feed-health{display:inline-flex;align-items:center;font-size:13px;font-weight:500;color:#46565f;border:1px solid #b4a69a60;padding:6px 11px;border-radius:8px;background:#ffffff70;max-width:100%;line-height:1.45}
 .summit-art{position:absolute;right:28px;bottom:0;width:315px;max-width:30%;pointer-events:none;opacity:.93;height:auto}
 .summit-art svg{display:block;width:100%;height:auto}
 .summit-art .sun{fill:#fff5d5;opacity:.96}
@@ -212,9 +212,9 @@ input::placeholder{color:var(--muted);opacity:.95;font-weight:400}
 }
 
 /* Warm sunrise contrast in dark mode; semantic fit colors remain unchanged. */
-:root[data-theme=dark] .welcome h1{color:#fff7ef}
-:root[data-theme=dark] .eyebrow,:root[data-theme=dark] .welcome-copy{color:#f3d8c7}
-:root[data-theme=dark] .feed-health{color:#f5dfd0;background:#ffffff0d;border-color:#ffffff40}
+:root[data-theme=dark] .welcome h1{color:#f0f3f4}
+:root[data-theme=dark] .eyebrow,:root[data-theme=dark] .welcome-copy{color:#e2d9cf}
+:root[data-theme=dark] .feed-health{color:#e7e1d8;background:#ffffff0d;border-color:#ffffff40}
 :root[data-theme=dark] .summit-art .far-mountain,:root[data-theme=dark] .summit-art .near-mountain{fill:#f7d1b2}
 :root[data-theme=dark] .summit-art .summit-line,:root[data-theme=dark] .summit-art .horizon{stroke:#f7d1b2}
 
@@ -254,10 +254,10 @@ input::placeholder{color:var(--muted);opacity:.95;font-weight:400}
 .job-card[data-family]:not([data-family=other]) .actions .button:hover{background:var(--family-hover);border-color:var(--family-hover)}
 
 /* Greeting artwork echoes the Onward rising-path mark. */
-.summit-art .path-halo{fill:#fff5d5;opacity:.58}
+.summit-art .path-halo{fill:#fffaf1;opacity:.72}
 .summit-art .progress-shadow{stroke:#34454b;opacity:.09}
-.summit-art .progress-path{stroke:#34454b;opacity:.83}
-.summit-art .progress-point{fill:#fff5d5;stroke:#34454b;stroke-width:3}
+.summit-art .progress-path{stroke:#34454b;opacity:.86}
+.summit-art .progress-point{fill:#f4e4d4;stroke:#34454b;stroke-width:3}
 :root[data-theme=dark] .summit-art .path-halo{fill:#f7d1b2;opacity:.16}
 :root[data-theme=dark] .summit-art .progress-shadow{stroke:#f7d1b2;opacity:.10}
 :root[data-theme=dark] .summit-art .progress-path{stroke:#f3e8dc;opacity:.95}

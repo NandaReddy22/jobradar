@@ -252,3 +252,13 @@ input::placeholder{color:var(--muted);opacity:.95;font-weight:400}
 .job-card[data-family] .company-logo,.job-card[data-family] .role-tag{background:var(--family-soft,var(--accent-soft));color:var(--family-text,var(--accent));border-color:var(--family-border,var(--accent-border))}
 .job-card[data-family]:not([data-family=other]) .actions .button{background:var(--family-button);border-color:var(--family-button)}
 .job-card[data-family]:not([data-family=other]) .actions .button:hover{background:var(--family-hover);border-color:var(--family-hover)}
+
+/* Greeting artwork echoes the Onward rising-path mark. */
+.summit-art .path-halo{fill:#fff5d5;opacity:.58}
+.summit-art .progress-shadow{stroke:#34454b;opacity:.09}
+.summit-art .progress-path{stroke:#34454b;opacity:.83}
+.summit-art .progress-point{fill:#fff5d5;stroke:#34454b;stroke-width:3}
+:root[data-theme=dark] .summit-art .path-halo{fill:#f7d1b2;opacity:.16}
+:root[data-theme=dark] .summit-art .progress-shadow{stroke:#f7d1b2;opacity:.10}
+:root[data-theme=dark] .summit-art .progress-path{stroke:#f3e8dc;opacity:.95}
+:root[data-theme=dark] .summit-art .progress-point{fill:#f4c7a5;stroke:#f3e8dc}

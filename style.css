@@ -1,17 +1,17 @@
 :root {
   color-scheme: light;
-  --bg:#f7f5f7; --panel:#ffffff; --subtle:#f4f0f6; --text:#25212b; --muted:#645b6a;
-  --line:#e8e1e9; --strong-line:#cfc2d3; --button:#6b3f78; --button-text:#fff; --button-hover:#50285e;
-  --focus:#865396; --accent:#6b3f78; --accent-soft:#f2e9f6; --accent-border:#dfcce6;
+  --bg:#f8f6f3; --panel:#ffffff; --subtle:#f5f0ea; --text:#26211c; --muted:#665c54;
+  --line:#e8dfd6; --strong-line:#d5c5b7; --button:#994a31; --button-text:#fff; --button-hover:#763720;
+  --focus:#a45134; --accent:#994a31; --accent-soft:#f9eae0; --accent-border:#e7c4b0;
   --match-bg:#eaf5ee; --match-text:#245b3b; --match-border:#c0deca;
   --stretch-bg:#fbf2e5; --stretch-text:#87511e; --stretch-border:#e9d0ad;
   --review-bg:#f1edf8; --review-text:#694782; --review-border:#d8c8e6;
-  --shadow:0 2px 8px rgba(52,30,60,.025); --hover-shadow:0 8px 26px rgba(52,30,60,.08);
+  --shadow:0 2px 8px rgba(85,51,28,.035); --hover-shadow:0 8px 26px rgba(85,51,28,.10);
 }
 :root[data-theme=dark]{
-  color-scheme:dark; --bg:#17131b; --panel:#241e2a; --subtle:#302839; --text:#f4edf7; --muted:#bdb2c4;
-  --line:#3f3547; --strong-line:#61506d; --button:#d8b8e6; --button-text:#2f193b; --button-hover:#e6c9f1;
-  --focus:#d8b8e6; --accent:#e0c5ef; --accent-soft:#37293f; --accent-border:#705681;
+  color-scheme:dark; --bg:#1c1816; --panel:#27211e; --subtle:#332b26; --text:#f5eee8; --muted:#c7b9ad;
+  --line:#453a32; --strong-line:#6c5545; --button:#f3b69a; --button-text:#342019; --button-hover:#ffd1b6;
+  --focus:#f3b69a; --accent:#ffc6ac; --accent-soft:#422c23; --accent-border:#80513d;
   --match-bg:#233b2f; --match-text:#b8e2c6; --match-border:#3d6950;
   --stretch-bg:#403224; --stretch-text:#f5d2a1; --stretch-border:#785736;
   --review-bg:#3b2e49; --review-text:#e4c8f5; --review-border:#6e5685;
@@ -38,21 +38,21 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .refresh-button:hover,.actions .button:hover{background:var(--button-hover)}
 .refresh-button:disabled{opacity:.65;cursor:wait}
 .shell{max-width:1330px;margin:0 auto;padding:28px 36px 40px}
-.welcome{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:175px;padding:24px 34px;border-radius:20px;color:#fff;border:1px solid #754c80;background:radial-gradient(ellipse at 89% 0%,rgba(207,150,219,.40),transparent 58%),linear-gradient(115deg,#32203c 0%,#593062 54%,#775584 100%);box-shadow:0 7px 23px rgba(77,41,91,.13)}
-:root[data-theme=dark] .welcome{background:radial-gradient(ellipse at 90% 0%,rgba(185,129,198,.34),transparent 60%),linear-gradient(115deg,#35203f,#4e2b5b 58%,#694679);border-color:#805b90}
+.welcome{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:175px;padding:24px 34px;border-radius:20px;color:#35231b;border:1px solid #eac8b4;background:radial-gradient(ellipse at 92% 0%,rgba(255,184,124,.44),transparent 58%),linear-gradient(115deg,#fff9ee 0%,#fce6d5 58%,#efbe9f 100%);box-shadow:0 7px 23px rgba(124,71,37,.10)}
+:root[data-theme=dark] .welcome{background:radial-gradient(ellipse at 90% 0%,rgba(223,131,84,.23),transparent 60%),linear-gradient(115deg,#35221b,#533022 58%,#79482e);border-color:#8e5e43;color:#fff}
 .welcome-content{position:relative;z-index:1;max-width:75%;width:100%}
-.eyebrow{display:flex;gap:8px;align-items:center;color:#f2e7f4;font-weight:550;font-size:14px;letter-spacing:.015em}
+.eyebrow{display:flex;gap:8px;align-items:center;color:#77503d;font-weight:550;font-size:14px;letter-spacing:.015em}
 .eyebrow .signal-dot,.eyebrow .divider,.eyebrow span:nth-child(2){display:none}
-.welcome h1{font-size:clamp(34px,4.4vw,49px);font-weight:670;line-height:1.12;letter-spacing:-.055em;margin:5px 0 8px;color:#fff}
-.welcome-copy{font-size:16px;line-height:1.45;color:#f4eaf5;margin:0 0 16px;max-width:600px}
-.feed-health{display:inline-flex;align-items:center;font-size:13px;font-weight:500;color:#f7eef8;border:1px solid #ffffff40;padding:6px 11px;border-radius:8px;background:#ffffff0d;max-width:100%;line-height:1.45}
+.welcome h1{font-size:clamp(34px,4.4vw,49px);font-weight:670;line-height:1.12;letter-spacing:-.055em;margin:5px 0 8px;color:#35231b}
+.welcome-copy{font-size:16px;line-height:1.45;color:#5f4233;margin:0 0 16px;max-width:600px}
+.feed-health{display:inline-flex;align-items:center;font-size:13px;font-weight:500;color:#654534;border:1px solid #b5755038;padding:6px 11px;border-radius:8px;background:#ffffff70;max-width:100%;line-height:1.45}
 .summit-art{position:absolute;right:28px;bottom:0;width:315px;max-width:30%;pointer-events:none;opacity:.93;height:auto}
 .summit-art svg{display:block;width:100%;height:auto}
-.summit-art .sun{fill:#fbe0ba;opacity:.96}
-.summit-art .far-mountain{fill:#f2d9f5;opacity:.13}
-.summit-art .near-mountain{fill:#f2d9f5;opacity:.24}
-.summit-art .summit-line{stroke:#f2d9f5;opacity:.9}
-.summit-art .horizon{stroke:#f2d9f5;opacity:.32}
+.summit-art .sun{fill:#fff5d5;opacity:.96}
+.summit-art .far-mountain{fill:#ac5e38;opacity:.13}
+.summit-art .near-mountain{fill:#ac5e38;opacity:.24}
+.summit-art .summit-line{stroke:#98572f;opacity:.9}
+.summit-art .horizon{stroke:#98572f;opacity:.32}
 .overview-panel{margin:26px 0 35px}
 .overview-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:11px}
 .overview-heading h2,.explore-heading h2,.results-heading h2{font-size:21px;font-weight:680;letter-spacing:-.035em;line-height:1.2;margin:0}
@@ -210,3 +210,10 @@ input::placeholder{color:var(--muted);opacity:.95;font-weight:400}
  .browse-panel:has(.extra-filters[open]){grid-template-columns:minmax(0,1fr) minmax(0,1.16fr)}
  .results-heading{margin-bottom:14px}
 }
+
+/* Warm sunrise contrast in dark mode; semantic fit colors remain unchanged. */
+:root[data-theme=dark] .welcome h1{color:#fff7ef}
+:root[data-theme=dark] .eyebrow,:root[data-theme=dark] .welcome-copy{color:#f3d8c7}
+:root[data-theme=dark] .feed-health{color:#f5dfd0;background:#ffffff0d;border-color:#ffffff40}
+:root[data-theme=dark] .summit-art .far-mountain,:root[data-theme=dark] .summit-art .near-mountain{fill:#f7d1b2}
+:root[data-theme=dark] .summit-art .summit-line,:root[data-theme=dark] .summit-art .horizon{stroke:#f7d1b2}

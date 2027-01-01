@@ -239,8 +239,8 @@ input::placeholder{color:var(--muted);opacity:.95;font-weight:400}
  --veeva-text:#ddc8fb;--veeva-soft:#3b304b;--veeva-border:#66517d;--veeva-line:#b49ad4;--veeva-button:#ddc8fb;--veeva-hover:#eddeff;
  --shadow:none;--hover-shadow:none
 }
-.brand-dot{color:#994a31}
-:root[data-theme=dark] .brand-dot{color:#f3b69a}
+.brand-dot{color:#34454b}
+:root[data-theme=dark] .brand-dot{color:#d5e2e6}
 .family-tab[data-family=salesforce],.job-card[data-family=salesforce]{--family-text:var(--sf-text);--family-soft:var(--sf-soft);--family-border:var(--sf-border);--family-line:var(--sf-line);--family-button:var(--sf-button);--family-hover:var(--sf-hover)}
 .family-tab[data-family=boomi],.job-card[data-family=boomi]{--family-text:var(--boomi-text);--family-soft:var(--boomi-soft);--family-border:var(--boomi-border);--family-line:var(--boomi-line);--family-button:var(--boomi-button);--family-hover:var(--boomi-hover)}
 .family-tab[data-family=veeva],.job-card[data-family=veeva]{--family-text:var(--veeva-text);--family-soft:var(--veeva-soft);--family-border:var(--veeva-border);--family-line:var(--veeva-line);--family-button:var(--veeva-button);--family-hover:var(--veeva-hover)}

@@ -217,3 +217,38 @@ input::placeholder{color:var(--muted);opacity:.95;font-weight:400}
 :root[data-theme=dark] .feed-health{color:#f5dfd0;background:#ffffff0d;border-color:#ffffff40}
 :root[data-theme=dark] .summit-art .far-mountain,:root[data-theme=dark] .summit-art .near-mountain{fill:#f7d1b2}
 :root[data-theme=dark] .summit-art .summit-line,:root[data-theme=dark] .summit-art .horizon{stroke:#f7d1b2}
+
+/* Coordinated accent palette: each technology has a consistent hue. */
+:root{
+ --bg:#f6f7f8;--panel:#fff;--subtle:#f0f2f3;--text:#222b30;--muted:#59646b;
+ --line:#e1e5e7;--strong-line:#c7cfd1;
+ --button:#34454b;--button-text:#fff;--button-hover:#223238;
+ --accent:#46565f;--accent-soft:#edf1f3;--accent-border:#ccd6db;--focus:#516f79;
+ --sf-text:#24646e;--sf-soft:#e8f3f4;--sf-border:#b6d6da;--sf-line:#599ba6;--sf-button:#27636c;--sf-hover:#184c55;
+ --boomi-text:#8a4c23;--boomi-soft:#fbefe0;--boomi-border:#e9cda8;--boomi-line:#c38a4d;--boomi-button:#875020;--boomi-hover:#6f3e18;
+ --veeva-text:#665181;--veeva-soft:#f0ebf8;--veeva-border:#d9c9eb;--veeva-line:#9b81bc;--veeva-button:#685181;--veeva-hover:#543a70;
+ --shadow:0 2px 9px rgba(35,50,56,.035);--hover-shadow:0 8px 24px rgba(35,50,56,.095)
+}
+:root[data-theme=dark]{
+ --bg:#171b1e;--panel:#22292d;--subtle:#2d3539;--text:#f0f3f4;--muted:#b6c2c8;
+ --line:#39444a;--strong-line:#54626a;
+ --button:#d5e2e6;--button-text:#22343b;--button-hover:#edf5f6;
+ --accent:#bfced6;--accent-soft:#38454d;--accent-border:#5b6e7a;--focus:#b7d9e0;
+ --sf-text:#a8dae0;--sf-soft:#263e45;--sf-border:#41646d;--sf-line:#70b1bb;--sf-button:#a8dae0;--sf-hover:#c6e9ee;
+ --boomi-text:#f2cc93;--boomi-soft:#423329;--boomi-border:#785b3c;--boomi-line:#c9965b;--boomi-button:#f2cc93;--boomi-hover:#ffe0b3;
+ --veeva-text:#ddc8fb;--veeva-soft:#3b304b;--veeva-border:#66517d;--veeva-line:#b49ad4;--veeva-button:#ddc8fb;--veeva-hover:#eddeff;
+ --shadow:none;--hover-shadow:none
+}
+.brand-dot{color:#994a31}
+:root[data-theme=dark] .brand-dot{color:#f3b69a}
+.family-tab[data-family=salesforce],.job-card[data-family=salesforce]{--family-text:var(--sf-text);--family-soft:var(--sf-soft);--family-border:var(--sf-border);--family-line:var(--sf-line);--family-button:var(--sf-button);--family-hover:var(--sf-hover)}
+.family-tab[data-family=boomi],.job-card[data-family=boomi]{--family-text:var(--boomi-text);--family-soft:var(--boomi-soft);--family-border:var(--boomi-border);--family-line:var(--boomi-line);--family-button:var(--boomi-button);--family-hover:var(--boomi-hover)}
+.family-tab[data-family=veeva],.job-card[data-family=veeva]{--family-text:var(--veeva-text);--family-soft:var(--veeva-soft);--family-border:var(--veeva-border);--family-line:var(--veeva-line);--family-button:var(--veeva-button);--family-hover:var(--veeva-hover)}
+.family-tab:not([data-family=all]){background:var(--family-soft);color:var(--family-text);border-color:transparent}
+.family-tab:not([data-family=all]):hover{border-color:var(--family-border)}
+.family-tab:not([data-family=all])[aria-pressed=true]{border-color:var(--family-border);color:var(--family-text);background:var(--family-soft);box-shadow:inset 0 -2px 0 var(--family-line)}
+.job-card[data-family]:not([data-family=other]){border-top:3px solid var(--family-line)}
+.job-card[data-family]:not([data-family=other]):hover{border-color:var(--family-border);border-top-color:var(--family-line)}
+.job-card[data-family] .company-logo,.job-card[data-family] .role-tag{background:var(--family-soft,var(--accent-soft));color:var(--family-text,var(--accent));border-color:var(--family-border,var(--accent-border))}
+.job-card[data-family]:not([data-family=other]) .actions .button{background:var(--family-button);border-color:var(--family-button)}
+.job-card[data-family]:not([data-family=other]) .actions .button:hover{background:var(--family-hover);border-color:var(--family-hover)}

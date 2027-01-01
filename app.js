@@ -92,9 +92,9 @@ function render(){
  $('jobs').replaceChildren();
  if(!rows.length){const box=node('div',null,'empty-state');box.append(node('h3','No jobs match these filters'),node('p','Try a different search or clear your filters.'));let clear=node('button','Clear filters','text-button');clear.type='button';clear.addEventListener('click',()=>{resetFilters();render();});box.append(clear);$('jobs').append(box);}
  for(let j of rows){
-  let a=node('article',null,'job-card'),tags=node('div',null,'tags');
+  let a=node('article',null,'job-card'),tags=node('div',null,'tags');a.dataset.family=jobFamily(j.category);
   const top=node('div',null,'job-top');const company=node('div',null,'company-ident');company.append(node('span',companyInitials(j.company),'company-logo'));const info=node('div');info.append(node('strong',j.company,'company-name'),node('span',j.location,'job-location'));company.append(info);top.append(company);const fresh=postingAgeMs(j.posted,at);top.append(node('span',postedLabel(j,at),fresh!==null&&fresh<=7*DAY_MS?'age-chip recent':'age-chip'));
-  tags.append(node('span',j.experience,'tag '+j.fit),node('span',roleLabel(j),'tag'));for(const c of clouds(j))tags.append(node('span',c,'tag'));
+  tags.append(node('span',j.experience,'tag '+j.fit),node('span',roleLabel(j),'tag role-tag'));for(const c of clouds(j))tags.append(node('span',c,'tag'));
   if(IS_PRIVATE&&j.mark&&j.mark!=='new')tags.append(node('span',j.mark[0].toUpperCase()+j.mark.slice(1),'tag mark-state'));
   if(j.stale)tags.append(node('span','Source failed — reverify','tag review'));
   a.append(top,node('h3',j.title,'job-title'),tags);
